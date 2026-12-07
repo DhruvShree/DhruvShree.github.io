@@ -1,0 +1,48 @@
+.bg-container {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/todolistbg.png");
+    background-size: cover;
+    height: 110vh;
+
+}
+
+.main-heading {
+    font-family: Roboto;
+    color: white;
+    text-align: center;
+}
+
+.sub-heading {
+    font-family: Roboto;
+    color: white;
+    text-align: center;
+
+}
+
+.sub_one_heading {
+    font-family: Roboto;
+    color: white;
+
+}
+
+.paragraph {
+    font-family: Roboto;
+    color: white;
+}
+
+.one {
+    font-family: Roboto;
+    text-align: center;
+    color: white;
+
+}
+
+.button {
+    font-family: Roboto;
+    background-color: orange;
+    color: white;
+
+}
+
+.button_one {
+    text-align: center;
+}
